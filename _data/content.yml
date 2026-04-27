@@ -1,7 +1,7 @@
 guide: |-
-  <h1>🎉 Hello and welcome to DomOS! 🎉</h1>
-  <p>My name is Dominik and this is my personal/portfolio website created as an OS simulation. I hope you like it!</p>
-  <p>Take a look around the desktop to find out more about me and my projects.</p>
+  <h1>🎉 Welcome to DomOS! 🎉</h1>
+  <p class="text-center">Hello, I'm Dominik and this is my portfolio website built as an OS simulation.</p>
+  <p class="text-center">Take a look around the desktop to find out more about me and my projects.</p>
   <h2 class="mt-2 lg:mt-4">What you can do:</h2>
   <ul>
     <li>Hover over desktop icons with your cursor to display a short description (tooltip).</li>
@@ -247,7 +247,7 @@ about_me_card: |-
       <h3 class="font-medium sm:-ml-5 mt-2">Interests</h3>
       <ul>
         <li class="ml-5 sm:ml-0">Taking care of my plants 🌱</li>
-        <li class="ml-5 sm:ml-0">Watching lots of YouTube videos 🎞</li>
+        <li class="ml-5 sm:ml-0">Watching YouTube 🎞</li>
         <li class="ml-5 sm:ml-0">Traveling and exploring nature's wonders ✈</li>
         <li class="ml-5 sm:ml-0">And of course, building awesome software with 💻!</li>
       </ul>
