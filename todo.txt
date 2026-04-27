@@ -1,8 +1,5 @@
-- Update guide window text
 - Update text for all projects
-- Redo guide window with divs and gap instead of manual top margins?
 - Put larger images and videos for projects
-- Capitalize words in titles?
 - Ideas for menu options: Find/Search
 - Add "skills" section to about card?
 - Add more padding to about card?
