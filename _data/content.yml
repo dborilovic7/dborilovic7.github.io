@@ -237,17 +237,16 @@ about_me_card: |-
     <div>
       <h3 class="font-medium">About</h3>
       <p>
-        I'm a Full-Stack Developer with a passion for creating.
-        I love seeing individual parts come together to form something greater,
-        whether in software development or anything else in the world.
+        Inspired by games and the creative potential of software from a young age, now working as a Full-Stack Developer.
+        I enjoy building systems where every piece fits together smoothly and works as intended.👌
       </p>
     </div>
 
     <div>
       <h3 class="font-medium sm:-ml-5 mt-2">Interests</h3>
       <ul>
-        <li class="ml-5 sm:ml-0">Taking care of my plants 🌱</li>
         <li class="ml-5 sm:ml-0">Watching YouTube 🎞</li>
+        <li class="ml-5 sm:ml-0">Cooking 🍛</li>
         <li class="ml-5 sm:ml-0">Traveling and exploring nature's wonders ✈</li>
         <li class="ml-5 sm:ml-0">And of course, building awesome software with 💻!</li>
       </ul>
