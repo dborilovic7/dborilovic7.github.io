@@ -162,7 +162,7 @@ img, video {
 }
 
 /* Temp styles for WIP projects */
-i.fa-radiation::before, i.fa-tree::before {
+i.fa-radiation::before, i.fa-van-shuttle::before {
   opacity: 50%;
 }
 
